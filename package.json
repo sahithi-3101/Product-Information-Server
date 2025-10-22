@@ -1,0 +1,13 @@
+{
+  "name": "simple-ecommerce-api",
+  "version": "1.0.0",
+  "description": "Simple Node + Express product API with frontend served from /public",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
